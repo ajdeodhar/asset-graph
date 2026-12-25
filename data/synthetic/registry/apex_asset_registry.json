@@ -1,0 +1,34 @@
+{
+  "plant": "Apex Petrochemical Plant",
+  "synthetic": true,
+  "assets": [
+    {
+      "tag": "P-101A",
+      "type": "centrifugal_pump",
+      "description": "Crude charge pump (duty)",
+      "unit": "100",
+      "aliases": ["P101A", "PUMP 101-A"]
+    },
+    {
+      "tag": "P-101B",
+      "type": "centrifugal_pump",
+      "description": "Crude charge pump (standby)",
+      "unit": "100",
+      "aliases": ["P101B", "PUMP 101-B"]
+    },
+    {
+      "tag": "V-201",
+      "type": "pressure_vessel",
+      "description": "High-pressure separator",
+      "unit": "200",
+      "aliases": ["V201", "HP SEPARATOR"]
+    },
+    {
+      "tag": "E-301",
+      "type": "heat_exchanger",
+      "description": "Feed/effluent exchanger",
+      "unit": "300",
+      "aliases": ["E301", "FEED EFFLUENT EXCH"]
+    }
+  ]
+}
